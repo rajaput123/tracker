@@ -1,0 +1,246 @@
+[
+  {
+    "module": "Temple Structure",
+    "subModules": [
+      { "name": "main temple", "assignee": "Shashank p", "completion": "100%", "deadline": "2/17/2026", "endDate": "21-Feb", "frontend": "Darshan" },
+      { "name": "sub temple", "completion": "100", "endDate": "21-Feb" },
+      { "name": "secread templt", "completion": "100", "endDate": "21-Feb" },
+      { "name": "zones", "completion": "100", "endDate": "21-Feb" },
+      { "name": "halls", "completion": "100", "endDate": "21-Feb" },
+      { "name": "counters", "completion": "100", "endDate": "21-Feb" },
+      { "name": "hierarchy view", "completion": "100", "endDate": "21-Feb" }
+    ]
+  },
+  {
+    "module": "Pr and communication",
+    "assignee": "Nagaraj",
+    "deadline": "2/17/2026",
+    "endDate": "21-Feb",
+    "frontend": "Vijalaxmi and kiran",
+    "backendInfo": "Nagaraj : 30, Kiran api's : 40, Vijaylakshmi api's : 8",
+    "subModules": [
+      { "name": "control center", "completion": "100", "endDate": "21-Feb" },
+      { "name": "announcement", "completion": "100", "endDate": "21-Feb" },
+      { "name": "media communication", "completion": "100", "endDate": "21-Feb" },
+      { "name": "live broadcast", "endDate": "21-Feb" },
+      { "name": "devote experience", "completion": "100", "endDate": "21-Feb" },
+      { "name": "public meetings", "completion": "100", "endDate": "21-Feb" },
+      { "name": "logs and reports", "completion": "100", "endDate": "21-Feb" }
+    ]
+  },
+  {
+    "module": "Ritual and Darshana",
+    "subModules": [
+      { "name": "seva listing", "assignee": "Usha", "completion": "100%", "deadline": "2/17/2026", "endDate": "21-Feb", "frontend": "Darshan" },
+      { "name": "Today - Dasboard", "completion": "100", "endDate": "21-Feb" },
+      { "name": "slot management", "completion": "100", "endDate": "21-Feb" },
+      { "name": "booking managament", "completion": "100", "endDate": "21-Feb" },
+      { "name": "pricing and rules", "completion": "100" },
+      { "name": "priest assignment", "completion": "100" },
+      { "name": "reports", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Booking management",
+    "subModules": [
+      { "name": "Today - Dasboard", "assignee": "Sourbha", "completion": "100%", "deadline": "2/17/2026", "frontend": "UI + BE" },
+      { "name": "all bookings", "completion": "100" },
+      { "name": "counter bookings", "completion": "100" },
+      { "name": "reports", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Stock and inventry",
+    "subModules": [
+      { "name": "Dashboard", "assignee": "Shashank P", "completion": "100%", "deadline": "2/17/2026", "frontend": "Darshan" },
+      { "name": "items listing", "completion": "100" },
+      { "name": "purchase", "completion": "100" },
+      { "name": "transaction", "completion": "100" },
+      { "name": "request", "completion": "100" },
+      { "name": "adjustment", "completion": "100" },
+      { "name": "reports", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Task managament",
+    "subModules": [
+      { "name": "dashboard", "assignee": "Shivu", "completion": "100%", "deadline": "2/17/2026", "frontend": "bhavana" },
+      { "name": "all task", "completion": "100" },
+      { "name": "my task", "completion": "100" },
+      { "name": "over due task", "completion": "100" },
+      { "name": "completed task", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Devote managament",
+    "subModules": [
+      { "name": "all devotes", "assignee": "Nagaraj", "completion": "100%", "deadline": "2/17/2026", "frontend": "kiran" },
+      { "name": "segements and groups" },
+      { "name": "dashboard" }
+    ]
+  },
+  {
+    "module": "freelancer managament",
+    "subModules": [
+      { "name": "Dashboard", "assignee": "jyoti", "completion": "50%", "deadline": "2/17/2026", "frontend": "UI + BE" },
+      { "name": "all freelancer", "completion": "50%" },
+      { "name": "assignments", "completion": "50%" },
+      { "name": "payments", "completion": "50%" },
+      { "name": "performance", "completion": "50%" }
+    ]
+  },
+  {
+    "module": "VIP devote management",
+    "subModules": [
+      { "name": "VIP dashboard", "assignee": "saba", "completion": "100%", "deadline": "2/17/2026", "frontend": "chetan", "backendInfo": "12 APIs" },
+      { "name": "VIP devote", "completion": "100", "endDate": "2/13/2026" },
+      { "name": "levels and privalages", "completion": "100", "endDate": "2/13/2026" },
+      { "name": "activaty and enganament", "completion": "100" },
+      { "name": "reports", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Event managament",
+    "subModules": [
+      { "name": "Dashboard", "assignee": "Manju", "deadline": "2/17/2026", "frontend": "UI + BE" },
+      { "name": "All events", "completion": "100" },
+      { "name": "Calander view", "completion": "100" },
+      { "name": "event tampletes", "completion": "100" },
+      { "name": "event resource" },
+      { "name": "event expences" },
+      { "name": "event reports" },
+      { "name": "event archive" }
+    ]
+  },
+  {
+    "module": "Feedback and analaytics",
+    "subModules": [
+      { "name": "Dashboard", "assignee": "Sughosh", "completion": "100%", "deadline": "2/17/2026", "frontend": "Vijayalaxmi", "backendInfo": "Vijayalaxmi -18 APIs (all api completed)" },
+      { "name": "Feedback collextion", "completion": "100%" },
+      { "name": "centiment analysis", "completion": "100%" },
+      { "name": "analytics and reports", "completion": "100%" }
+    ]
+  },
+  {
+    "module": "Donation Managament",
+    "subModules": [
+      { "name": "Dashboard", "assignee": "Vikas", "completion": "100%", "deadline": "2/17/2026", "frontend": "Vijalaxmi", "backendInfo": "Vijayalaxmi -28 APIs (all api completed)" },
+      { "name": "Doner registery", "completion": "100", "endDate": "2/13/2026" },
+      { "name": "record donation", "completion": "100" },
+      { "name": "fund allocation", "completion": "100" },
+      { "name": "reports", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Branch management",
+    "subModules": [
+      { "name": "Dashboard", "assignee": "amit", "completion": "100%", "deadline": "2/17/2026", "frontend": "UI + BE" },
+      { "name": "All branches", "completion": "100" },
+      { "name": "branch reports", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Institution",
+    "subModules": [
+      { "name": "Dashboard", "assignee": "Vinay", "completion": "100%", "deadline": "2/17/2026", "frontend": "UI + BE" },
+      { "name": "all Institution", "completion": "100" },
+      { "name": "reports", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Projects and intiatives",
+    "subModules": [
+      { "name": "Dashboard", "assignee": "Manju K", "completion": "100%" },
+      { "name": "all projects", "completion": "100" },
+      { "name": "timeline", "completion": "100" },
+      { "name": "reports", "completion": "100" },
+      { "name": "archive", "completion": "100" }
+    ]
+  },
+  {
+    "module": "settings",
+    "subModules": [
+      { "name": "profile", "assignee": "Shashank p", "deadline": "2/17/2026", "frontend": "UI + BE" }
+    ]
+  },
+  {
+    "module": "People and HR",
+    "subModules": [
+      { "name": "Employee onboard", "assignee": "Shashank p", "completion": "100%", "deadline": "2/17/2026", "frontend": "Darshan" },
+      { "name": "Organzations", "completion": "100" },
+      { "name": "Leaves and holidays", "completion": "100" },
+      { "name": "Shifts", "completion": "100" },
+      { "name": "Attedence", "completion": "100" },
+      { "name": "expennese" }
+    ]
+  },
+  {
+    "module": "Information",
+    "subModules": [
+      { "name": "Over view", "assignee": "Shashank B and Aishwarya", "completion": "100%", "deadline": "2/17/2026", "frontend": "Kiran" },
+      { "name": "submission", "completion": "100%" },
+      { "name": "edit request", "completion": "100%" },
+      { "name": "temples", "completion": "100%" },
+      { "name": "duplicates", "completion": "100%" },
+      { "name": "contiributors", "completion": "100%" },
+      { "name": "categories", "completion": "100%" },
+      { "name": "Audit" }
+    ]
+  },
+  {
+    "module": "Onboarding",
+    "subModules": [
+      { "name": "over view", "assignee": "Shashank B and Aishwarya", "completion": "100%", "deadline": "2/17/2026", "frontend": "Kiran" },
+      { "name": "registrition pipeline", "completion": "100%" },
+      { "name": "direct onboarding", "completion": "100%" },
+      { "name": "Approval logs", "completion": "100%" }
+    ]
+  },
+  {
+    "module": "Tannents",
+    "subModules": [
+      { "name": "Over view", "assignee": "Shashank B and Aishwarya", "completion": "100%", "deadline": "2/17/2026", "frontend": "Aishwarya" },
+      { "name": "All tannents", "completion": "100%" },
+      { "name": "Subscription Plan", "completion": "100%" },
+      { "name": "usage monitoring", "completion": "100%" },
+      { "name": "suspension and complience", "completion": "100%" },
+      { "name": "region management", "completion": "100%" },
+      { "name": "logs", "completion": "100%" }
+    ]
+  },
+  {
+    "module": "Login",
+    "subModules": [
+      { "name": "over view", "assignee": "Inchara", "deadline": "2/17/2026", "frontend": "bhavana" },
+      { "name": "leave", "completion": "100%", "endDate": "2/13/2026" },
+      { "name": "profile", "completion": "100", "endDate": "2/13/2026" },
+      { "name": "task", "completion": "100", "endDate": "2/13/2026" },
+      { "name": "home", "completion": "100" },
+      { "name": "attendence", "completion": "100" },
+      { "name": "alerts", "completion": "100", "endDate": "2/13/2026" }
+    ]
+  },
+  {
+    "module": "Login and register",
+    "subModules": [
+      { "name": "over view", "assignee": "Akshata", "completion": "100%", "deadline": "2/17/2026", "frontend": "chetan", "backendInfo": "32 APIs" },
+      { "name": "home", "completion": "100" },
+      { "name": "explore", "completion": "100" },
+      { "name": "bookings" },
+      { "name": "profile", "completion": "100" },
+      { "name": "calender view", "completion": "100" },
+      { "name": "edit request", "completion": "100" },
+      { "name": "feedback", "completion": "100" },
+      { "name": "Stories", "completion": "100" },
+      { "name": "quick actions: Contribute", "completion": "100" },
+      { "name": "quick actions: plan my event", "completion": "100" },
+      { "name": "quick actions: family tree", "completion": "100" },
+      { "name": "quick actions: invites", "completion": "100" }
+    ]
+  },
+  {
+    "module": "Auth and RBAC",
+    "assignee": "Anil and jyoti",
+    "completion": "50%"
+  }
+]

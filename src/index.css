@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;400;600;800&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Orbitron', sans-serif;
+
+  --color-neon-cyan: #00ffff;
+  /* Electric Cyan - Brighter */
+  --color-neon-pink: #ff0099;
+  /* Hot Pink - Brighter */
+  --color-neon-orange: #fff01f;
+  /* Cyber Yellow */
+  --color-neon-red: #39ff14;
+  /* Neon Green (Replacing Red for better vis) */
+  --color-dark-bg: #000000;
+  /* Pure Black for contrast */
+  --color-card-bg: #13131a;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-dark-bg)] text-white antialiased overflow-hidden;
+    background-image: radial-gradient(circle at 50% 0%, #1a1a2e 0%, #0a0a0f 100%);
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-[var(--color-card-bg)] border border-white/10 rounded-xl backdrop-blur-sm;
+  }
+
+
+
+
+}
+
+@layer utilities {
+  .animate-scroll {
+    animation: scroll 20s linear infinite;
+  }
+
+  .animate-scroll-slow {
+    animation: scroll 10s linear infinite;
+  }
+
+  /* Custom scrollbar hide */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
